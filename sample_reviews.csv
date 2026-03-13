@@ -1,0 +1,11 @@
+review_text,sentiment
+"This product is amazing and works perfectly",positive
+"Very bad quality, broke in one day",negative
+"Excellent value for money, highly recommend",positive
+"Terrible experience, waste of money",negative
+"I am happy with this purchase",positive
+"Not good, arrived damaged",negative
+"Loved it, will buy again",positive
+"Worst product I have ever used",negative
+"Good performance and fast delivery",positive
+"The item stopped working after a week",negative
